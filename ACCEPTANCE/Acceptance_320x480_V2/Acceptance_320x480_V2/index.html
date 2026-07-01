@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="ad.size" content="width=320,height=480">
+    <link rel="icon" href="data:;base64,iVBORw0KGgo=">
+    <title>Publicis</title>
+
+    <!-- Ad Platform -Click Tag -->
+    <script type="text/javascript">var clickTag = "http://www.google.com";</script>
+
+    <!-- Css - Style -->
+    <link href="css/style.css" rel="stylesheet" media="all">
+
+</head>
+
+<body>
+    <div id="viewport" class="adSize vidHid">
+       
+       
+       
+        <div id="BG_1" class="posAb adSize topLef bgDef obj"></div>    
+        <div id="f1txt1" class="f1txt adSize posAb topLef bgDef obj"></div>
+        <div id="BG_2" class="posAb adSize topLef bgDef obj"></div>    
+        <div id="f2txt1" class="f2txt adSize posAb topLef bgDef obj"></div> 
+        <div id="logo" class="f2txt adSize posAb topLef bgDef obj"></div> 
+        <div id="BG_3" class="posAb adSize topLef bgDef obj"></div>  
+        <div id="every" class="posAb adSize topLef bgDef obj"></div> 
+        <div id="BG_3mask" class="posAb adSize2 topLef bgDef obj"></div>
+        <div id="mask1" class="posAb adSize topLef bgDef obj">
+            <div id="V" class="posAb adSize topLef bgDef obj"></div>
+            <div id="I" class="posAb adSize topLef bgDef obj"></div>
+            <div id="S" class="posAb adSize topLef bgDef obj"></div>
+            <div id="A" class="posAb adSize topLef bgDef obj"></div>
+        </div>
+                
+
+
+        <div id="border" class="adSize posAb topLef" ></div>
+        <a id="clickable" class="adSize posAb topLef" href="javascript:void(window.open(window.clickTag, 'blank'))"></a>
+
+    </div>
+
+    <!-- Libs -->
+    <script src="https://s0.2mdn.net/ads/studio/cached_libs/gsap_3.2.4_min.js"></script>
+    <script src="js/libs/imagesloaded.pkgd.min.js"></script>
+
+    <!-- Ad Animation -->
+    <script src="js/animation.js"></script>
+
+    <!-- Image Loader -->
+    <script type="text/javascript">
+        var imgloads = document.querySelectorAll('*');
+        var viewportChildren = document.getElementById('viewport').children;
+        var imgcount = 0;
+
+        for (var i = 0; i < viewportChildren.length; i++) {
+            viewportChildren[i].style.opacity = 0;
+        }
+
+        window.addEventListener("DOMContentLoaded", function () {
+            for (var i = 0; i < imgloads.length; i++) {
+                imagesLoaded(imgloads[i], { background: true }, function () {
+                    imgcount++;
+                    if (imgcount === imgloads.length) {
+                        init();
+                    }
+                })
+            }
+        }, false);
+    </script>
+</body>
+
+</html>

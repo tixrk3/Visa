@@ -1,0 +1,64 @@
+/* Box sizing rules */ *, *::before, *::after { box-sizing: border-box; } /* Remove default padding */ ul[class], ol[class] { padding: 0; } /* Remove default margin */ body, h1, h2, h3, h4, p, ul[class], ol[class], li, figure, figcaption, blockquote, dl, dd { margin: 0; } /* Set core body defaults */ body { min-height: 100vh; scroll-behavior: smooth; text-rendering: optimizeSpeed; line-height: 1.5; } /* Remove list styles on ul, ol elements with a class attribute */ ul[class], ol[class] { list-style: none; } /* A elements that don't have a class get default styles */ a:not([class]) { text-decoration-skip-ink: auto; } /* Make images easier to work with */ img { max-width: 100%; display: block; } /* Natural flow and rhythm in articles by default */ article > * + * { margin-top: 1em; } /* Inherit fonts for inputs and buttons */ input, button, textarea, select { font: inherit; } /* Remove all animations and transitions for people that prefer not to see them */ @media (prefers-reduced-motion: reduce) { * { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; scroll-behavior: auto !important; } }
+
+html {
+    -moz-osx-font-smoothing: grayscale;
+    -webkit-font-smoothing: antialiased;
+    font-weight: normal;
+    font-style: normal; 
+}
+
+#viewport {
+    overflow: hidden;
+    background-color: white;
+    position: relative;
+    margin: 0 auto;
+    cursor: pointer;
+}
+
+#border {
+    pointer-events: none;
+    box-sizing: border-box;
+    -moz-box-sizing: border-box;
+    -webkit-box-sizing: border-box;
+    border: 1px solid black;
+}
+
+/* Utility Classes */
+.adSize { width: 320px; height: 480px;}
+.adSize2 { width: 43%; height: 100%;}
+.vidHid{opacity: 0; visibility: hidden;}
+.posAb{position:absolute;}
+.topLef{left: 0px; top: 0px;}
+.topLef2{left: 0px; top: 0px;}
+.botLef{left: 0px; bottom: 0px;}
+.bgDef{background-size: contain !important; background-repeat: no-repeat !important; }  
+.overFlowHid{overflow: hidden;}
+
+#f1txt1 {background-image: url("../assets/txt1.png");}  
+#f2txt1 {background-image: url("../assets/txt2.png");}
+#logo {background-image: url("../assets/logo.png");}
+
+
+#BG_1 {background-image: url("../assets/BG_1.jpg");} 
+#BG_2 {background-image: url("../assets/BG_2.jpg");}
+#BG_3 {background-color: white;}
+#BG_3mask {background-color: white;}
+
+#V {background-image: url("../assets/V.png");}
+#I {background-image: url("../assets/I.png");}
+#S {background-image: url("../assets/S.png");}
+#A {background-image: url("../assets/A.png");}
+#every {background-image: url("../assets/every.png");}
+
+
+
+
+#mask1 {
+    width: 320px;
+    height: 480px;
+    position: absolute;
+    left: 0;
+    top: 0;
+    overflow: hidden;
+    clip-path: polygon(0% 0%, 40% 0%, 40% 100%, 0% 100%);
+}
